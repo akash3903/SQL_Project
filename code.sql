@@ -67,13 +67,3 @@ SELECT
 FROM accidents
 GROUP BY City_Name
 ORDER BY Count DESC;
-
-
-
-
-
-    
-
-
-
-
